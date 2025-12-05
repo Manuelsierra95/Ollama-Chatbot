@@ -1,31 +1,41 @@
-# shadcn/ui monorepo template
+# Ollama Chatbot
 
-This template is for creating a monorepo with shadcn/ui.
+Aplicación de chat con IA utilizando Ollama en un monorepo con shadcn/ui.
 
-## Usage
+## Requisitos
+
+- Node.js 18+
+- pnpm
+- Ollama instalado -> https://ollama.com/
+- Bun -> https://bun.com/
+
+## Instalación
 
 ```bash
-pnpm dlx shadcn@latest init
+pnpm install
 ```
 
-## Adding components
-
-To add components to your app, run the following command at the root of your `web` app:
+## Ejecución
 
 ```bash
-pnpm dlx shadcn@latest add button -c apps/web
+pnpm run dev
 ```
 
-This will place the ui components in the `packages/ui/src/components` directory.
+Esto iniciará la API, la aplicación web y ollama.
 
-## Tailwind
+- API: [https://localhost:8787/api](http://localhost:8787/api)
+- Web: [https://localhost:3000](http://localhost:3000/)
 
-Your `tailwind.config.ts` and `globals.css` are already set up to use the components from the `ui` package.
+## Capturas de Pantalla
 
-## Using components
+### Interfaz Principal
 
-To use the components in your app, import them from the `ui` package.
+<img src="./public/ui.png" width="500" alt="UI Principal">
 
-```tsx
-import { Button } from "@workspace/ui/components/button"
-```
+### Escribiendo
+
+<img src="./public/escribiendo.png" width="500" alt="Escribiendo">
+
+### Respuesta
+
+<img src="./public/respuesta.png" width="500" alt="Respuesta">

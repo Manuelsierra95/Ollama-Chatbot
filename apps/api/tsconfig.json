@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@env": ["env.d.ts"],
+      "@workspace/types/*": ["../../packages/types/src/*"]
+    }
+  }
+}
